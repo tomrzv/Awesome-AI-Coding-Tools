@@ -64,6 +64,7 @@ This repository focuses on **useful, recognized, and widely discussed tools** ac
 | Amazon Q Developer | AWS-focused coding assistant for building, debugging, and cloud-integrated development | [🔗](https://aws.amazon.com/q/developer/) |
 | Gemini Code Assist | Google’s AI coding assistant for code generation, explanation, and cloud workflows | [🔗](https://codeassist.google) |
 | Replit | Browser-based development environment with built-in AI assistance and instant deployment workflows | [🔗](https://replit.com/) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ---
 
